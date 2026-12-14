@@ -15,7 +15,7 @@
                 <div class="password-input-wrapper">
                     <input
                         class="passkey-input"
-                        placeholder="{{ $translation['Reg_SL5_PH1'] }}"
+                        placeholder="{{ $translation['HS_EnterPasskeyPH'] ?? $translation['Reg_SL5_PH1'] }}"
                         id="passkey-input"
                         type="text"
                         autocomplete="new-password"

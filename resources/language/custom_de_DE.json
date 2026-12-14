@@ -25,6 +25,7 @@
     "MistakeWarning": "GPTalk kann Fehler machen. Überprüfe wichtige Informationen.",
     "hawki_name": "GPTalk",
     "ClearLocalData": "Schlüsselbunddaten aus diesem Browser entfernen und abmelden",
+    "HS_EnterPasskeyPH": "Gib hier deinen bestehenden Datakey ein",
     "Cnf_passkeyRemove": "Durch die Bestätigung werden deine Schlüsselbunddaten aus diesem Browser entfernt.<br><br> <b>Solltest Du Dich an diesem Browser erneut anmelden, benötigst Du Deinen Datakey um auf Deine verschlüsselten Chats zugreifen zu können.<b>",
 
     "Reg_SL4_H": "Erstelle deinen Datakey! 🔒",
